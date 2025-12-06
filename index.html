@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AC1</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <style>
+        .container {
+            max-width: 1500px;
+            /* margin: 1rem 2rem; */
+            padding: 1rem 2rem;
+            background: #fff;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            width: 90%;
+        }
+        h2{
+            font-family: Comic Sans MS;
+        }
+    </style>
+</head>
+
+
+<body>
+    <header class="header">
+        <img src="./logo/Logo.png" alt="Logo" class="logo" />
+        <img src="./logo/header.png" alt="Header" class="header-image" />
+    </header>
+    
+    <h1 class="text-center mt-2">Built-in Modules of Python</h1>
+    <div class="container mt-3">
+        <p>
+            Before we start learning, imagine you’re creating an exciting game or an app. But before you even get started, you realize you need some extra features: a timer for countdowns, a way to pick a random number, or even a way to exit the program if something goes wrong. 
+<br><br><b>Q. What would you do?</b>
+<br><br><b>Ans.:</b> You would write the code for these features.
+<br><br>That’s one way! But think about it, features like generating random numbers, adding delays, or exiting a program are so common that many applications use them. Wouldn’t it be frustrating to rewrite the code every time?
+<br><br>Python solves this problem by providing <b>built-in modules!</b>
+        </p>
+    <h2 style="text-align: center;color: rgb(233, 101, 25)"><u>Python’s built-in modules</u></h2>
+    <br>
+    <p>
+        Python’s built-in modules are pre-made code that helps us to perform common tasks easily. 
+        <br><br> We don’t have to worry about writing everything from scratch; we can use these modules to make our programs efficient.
+        <br><br>You can think of Python’s built-in modules as a <b>toolbox</b>. 
+        <br><br>It contains many functions, and each function is like a tool inside that box. When building something, you don’t need to create a screwdriver or hammer; you just use the right tool. 
+        <br><br>Just like that, modules help us to build bigger projects faster by providing <b>ready-made tools</b> for common tasks.
+        <br><br>We’ll look at a few built-in modules today that are super handy — and you’ll get to try them out too!
+        <br><br>Let’s start with <b>random</b> module. 
+    </p>
+    <h2 style="text-align: center;color: rgb(233, 101, 25)"><u>random Module</u></h2>
+    <br>
+    <p>
+        The <b>random</b> module, as the name suggests, helps us to generate random numbers or make random choices.
+        <br><br>It is often used in games, quizzes, and simulations to create unpredictable outcomes.
+        <br><br>Python doesn’t load all the modules by default; if it did, everything would slow down! So if we want to use a module, we need to import it first.
+        <br><br>If we want to use the <b>random</b> module, we need to import it like this:
+        <br><br><img style="min-width: 240px;" width="30%" src="./images/Image_1.png" alt="">
+        <br><br>Let’s have a look at some useful functions in the random module. 
+    </p>
+    <ul style="font-size: 1.4rem;">
+        <li>
+            <b>random.randint(a,b)</b>
+            <br>It generates a random integer between a and b (both inclusive).
+            <br><br>Let’s say you are creating a game where the user needs to roll the dice. When you roll the dice, what are the possible numbers that you may get?
+            <br><br>It can be between 1 and 6, both inclusive.
+            <br><br>Let’s write code to generate a random integer between 1 and 6 and print it.
+            <br><br><img style="min-width: 240px;" width="30%" src="./images/Image_2.png" alt="">
+            <br><br>Every time we run this code, we will get a new random number between 1 and 6.
+
+
+
+
+            <br><br><b>Output:</b>
+            <br><img style="min-width: 240px;" width="30%" src="./images/Image_3.gif" alt="">
+            <br><br>Let’s see another function of the random module.
+        </li>
+        <br><li>
+            <b>random.random()</b>
+            <br>It returns a random floating-point number between 0 and 1(0 inclusive and 1 exclusive).
+            <br><br>This is often used to simulate chance or probability.
+            <br><br>Let’s store the result of random.random() in the variable <b>m</b> and print it.
+            <br><br><img style="min-width: 240px;" width="30%" src="./images/Image_4.png" alt="">
+            <br><br>Now, every time we run the code, we will get a floating-point number between 0 and 1, where 0 is included and 1 is excluded.
+            <br><br><b>Output:</b>
+            <br><br><img style="min-width: 240px;" width="30%" src="./images/Image_5.gif" alt="">
+
+            <br><br>Let’s see another function.
+
+        </li><br>
+        <li>
+            <b>random.uniform(a,b)</b>
+            <br>It returns a floating-point number between a and b(both included).
+            <br><br>a and b can both be integers, floats, or a combination of an integer and a float.
+            <br><br>This is usually used when you want to simulate measurements like temperature or speed.
+            <ul>
+                <li>
+                    <b>a and b are both integers</b>
+                    <br>Let’s generate a random number between 2 and 5 using random.uniform()
+                    <br><br><img style="min-width: 240px;" width="30%" src="./images/Image_6.png" alt="">
+                    <br><br>Every time you run the code, you will get a random floating-point number between 2 and 5.
+                    <br><br><b>Output:</b>
+                    <br><img style="min-width: 240px;" width="30%" src="./images/Image_7.gif" alt="">
+                </li><br>
+                <li>
+                    <b>a and b are both floats</b>
+                    <br>Let’s generate a random floating number between 2.6 and 5.9
+                    <br><br><img style="min-width: 240px;" width="30%" src="./images/Image_8.png" alt="">
+                    <br><br>Every time you run the code, you will get a random number between 2.6 and 5.9
+                    <br><br><b>Output:</b>
+                    <br><img style="min-width: 240px;" width="35%" src="./images/Image_9.gif" alt="">
+                </li>
+                <br><li>
+                    <b>a and b are a combination of integer and float</b>
+                    <br>Let’s generate a random number of float type between 2.6 and 5
+                    <br><br><img style="min-width: 240px;" width="35%" src="./images/Image_10.png" alt="">
+                    <br><br>Every time you run the code, you will get a random number between 2.6 and 5
+
+
+
+                    <br><br><b>Output:</b>
+                    <br><img style="min-width: 240px;" width="35%" src="./images/Image_11.gif" alt="">
+                </li>
+            </ul><br>
+            Now let’s see some functions in the random module for sequences!
+        </li>
+        <br><li>
+            <b>random.choice(sequence)</b>
+            <br>It selects and returns a random element from a list, tuple, or string.
+            <br><br>Let’s say you want to pick a random color from a list of colors, you can do that with random.choice()
+            <br><br>Let’s create a list of colors.
+            <br><br><img style="min-width: 240px;" width="50%" src="./images/Image_12.png" alt="">
+            <br><br>Now let’s pick a color randomly from the list and print it.
+            <br><br><img style="min-width: 240px;" width="35%" src="./images/Image_13.png" alt="">
+            <br><br>Python will pick one color randomly from the list every time you run the code.
+
+
+
+
+            <br><br><b>Output:</b>
+            <br><img style="min-width: 240px;" width="40%" src="./images/Image_14.gif" alt="">
+
+        </li>
+        <li>
+            <b>random.shuffle()</b>
+            <br>It randomly shuffles the elements of an immutable sequence, meaning the original sequence itself gets changed.
+            <br><br>It is commonly used in:
+<ul>
+    <li>Games- To shuffle a deck of cards or shuffle a list of questions in a quiz.</li>
+    <li>Simulations- To eliminate bias by rearranging data randomly before processing.</li>
+</ul>
+Let’s say you want to shuffle the list of numbers.
+<br><br>Let’s create a list of numbers.
+
+<br><br><img style="min-width: 240px;" width="40%" src="./images/Image_15.png" alt="">
+
+
+
+
+
+<br><br>Now, let’s shuffle the list and print it.
+<br><br><img style="min-width: 240px;" width="30%" src="./images/Image_16.png" alt="">
+<br><br>Every time you run the code, you get a shuffled list.
+<br><br><b>Output:</b>
+
+<br><img style="min-width: 240px;" width="35%" src="./images/Image_17.gif" alt="">
+
+        </li>
+    </ul>
+    <p>
+        Now, let’s learn about the time module!
+    </p>
+    <h2 style="text-align: center;color: rgb(233, 101, 25)"><u>time Module</u></h2>
+    <br>
+    <p>
+        The <b>time</b> module, as the name suggests, helps us work with time; we can pause programs, create timers, or measure how long things take.
+        <br><br>Let’s see the functions in the time module.
+
+    </p>
+    <ul style="font-size: 1.4rem;">
+        <li>
+            <b>time.sleep(n)</b>
+            <br> It pauses the program for ‘n’ seconds.
+            <br><br>Let’s import the time module.
+            <br><br><img style="min-width: 240px;" width="20%" src="./images/Image_18.png" alt="">
+            <br><br>Now, let’s write a program that waits 5 seconds before printing ‘Welcome to the time module’.
+            <br><br><img style="min-width: 240px;" width="40%" src="./images/Image_19.png" alt="">
+            <br><br>Every time we run this code, it will wait for 5 seconds and then print “Welcome to the time module!”
+            
+            
+            
+            
+            
+            
+            <br><br><b>Output:</b>
+            <br><img style="min-width: 240px;" width="45%" src="./images/Image_20.gif" alt="">
+            <br><br>Let’s see another function of the time module.
+            
+        </li><br>
+        <li>
+            <b>time.time()</b>
+            <br>It gives us how many seconds have passed from a long time ago (January 1, 1970 UTC). While this might sound complicated but this is extremely useful when we want to measure how long something takes.
+            <br><br>Let’s write a small program that measures how long it takes to run a loop 10000 times!
+            <br><br>First, we will store the starting time before the loop executes.
+            <br><br><img style="min-width: 240px;" width="30%" src="./images/Image_21.png" alt="">
+            <br><br>Now let’s write a loop that executes 100000000(100 million or 10 crore) times! 
+            <br><br>We don’t want the loop to do anything, so we will add a pass statement inside it.
+            <br><br><img style="min-width: 240px;" width="35%" src="./images/Image_22.png" alt="">
+            <br><br>Now, we will record the time after the loop ends and store it in the variable end_time.
+            <br><br><img style="min-width: 240px;" width="35%" src="./images/Image_23.png" alt="">
+            <br><br>Now, we will find the difference between end_time and start_time, store the difference in time_taken, and print it.
+            <br><br><img style="min-width: 240px;" width="40%" src="./images/Image_24.png" alt="">
+            <br><br>Every time we run this code, it will calculate and display the time taken by the loop to complete.
+
+            <br><br><b>Output:</b>
+            <br><img style="min-width: 240px;" width="40%" src="./images/Image_25.gif" alt="">
+        </li>
+    </ul>
+    <br><h2 style="text-align: center;color: rgb(233, 101, 25)"><u>datetime Module</u></h2>
+    <br>
+    <p>
+        The <b>datetime</b> module helps us with dates and times in a much more detailed way than the time module.
+        <br><br>We can find the current date and time, format it, and even extract specific parts like the day, month, year, hour, or minute.
+        <br><br>It’s useful when:
+
+    </p>
+    <ul style="font-size: 1.4rem;">
+        <li>You want to display the current date or time in your apps.</li>
+        <li>You need to track when something happened.</li>
+        <li>You want to log events, add timestamps, or even schedule actions.</li>
+    </ul>
+    <p>
+        The datetime module is not just one thing — it includes several classes like:
+    </p>
+    <ul style="font-size: 1.4rem;">
+        <li>datetime</li>
+        <li>date</li>
+        <li>time</li>
+        <li>timedelta</li>
+        <li>timezone</li>
+    </ul>
+    <p>
+        Each of these helps us work with different aspects of dates and times.
+        <br><br>We will see the datetime class, because it gives us access to both the current date and time.
+        <br><br>Let’s import the datetime class from the datetime module.
+        <br><br><img style="min-width: 240px;" width="40%" src="./images/Image_26.png" alt="">
+        <br><br>Let’s have a look at functions in the datetime module.
+
+    </p>
+        <ul style="font-size: 1.4rem;">
+            <li>
+                <b>datetime.now()</b>
+                <br>It returns the current date and time. You can optionally pass a timezone object as a parameter to get the date and time in a specific timezone.
+                <br><br>Let’s store the current date and time in date_time and print it.
+                <br><br><img style="min-width: 240px;" width="45%" src="./images/Image_27.png" alt="">
+
+
+
+
+                <br><br>We can use <b>.date()</b> on the datetime object returned by datetime.now() to get only the date part.
+                <br><br><img style="min-width: 240px;" width="35%" src="./images/Image_28.png" alt="">
+                <br><br>We can use <b>.time()</b> on the datetime object returned by datetime.now() to get only the time part.
+                <br><br><img style="min-width: 240px;" width="35%" src="./images/Image_29.png" alt="">
+                <br><br>We can even extract specific parts like the year, month, day, hour, minute, or second using dot notation.
+                <br><br><img style="min-width: 240px;" width="45%" src="./images/Image_30.png" alt="">
+                <br><br>We can use <b>.strftime()</b> with the datetime object to format into a custom, readable format.
+                <br><br>We use this when we want to display the date or time in a specific way — for example, 01-05-2025 instead of the default format.
+                <br><br>We call .strftime() on a datetime object and pass a format string made up of special symbols.
+                <br><br>The following are the special symbols:
+                <ul>
+                    <li>%Y - Year
+                    </li>
+                    <li>%m - Month</li>
+                    <li>%d - Day
+                    </li>
+                    <li>%H - Hour</li>
+                    <li>%M - Minutes</li>
+                    <li>%S - Seconds</li>
+                </ul>
+                If you want the format day-month-year hour:minute:second, you write:
+                <br><br><img style="min-width: 240px;" width="65%" src="./images/Image_31.png" alt="">
+                <br><br>If you want the format year/month/date hour:minute, you write:
+                <br><br><img style="min-width: 240px;" width="65%" src="./images/Image_32.png" alt="">
+
+
+            </li>
+            
+        </ul>
+        <p>
+            Now, let’s learn about the sys module.
+        </p>
+        <h2 style="text-align: center;color: rgb(233, 101, 25)"><u>sys Module</u></h2>
+        <br>
+        <p>
+            The ‘sys’ in the sys module stands for “system”. It helps us to interact with the Python interpreter and the system running our program.
+            <br><br>It can be used for several important tasks:
+
+        </p>
+        <ul style="font-size: 1.4rem;">
+            <li>Exiting a program early</li>
+            <li>Reading command-line arguments</li>
+            <li>Managing system-specific parameters and functions</li>
+            <li>Redirecting output or errors</li>
+        </ul>
+        <p>
+            Let’s see a function of the sys module.
+
+
+            <br><br><b>sys.exit()</b>
+            <br><br>sys.exit(): Immediately stops the program by raising a SystemExit exception.
+            <br><br>Let’s import the sys module.
+            <br><br><img style="min-width: 240px;" width="20%" src="./images/Image_33.png" alt="">
+            <br><br>We’ll write a small program that exits if the user's age is below a certain limit.
+            <br><br>Let’s take the input of age from the user.
+            <br><br><img style="min-width: 240px;" width="40%" src="./images/Image_34.png" alt="">
+            <br><br>Now, we will check if the age is less than 5, and if it is, we will print “Sorry, you’re too young to use this app.” and exit the program using sys.exit()
+            <br><br><img style="min-width: 240px;" width="45%" src="./images/Image_35.png" alt="">
+            <br><br>If the user’s age is greater than 5, then we will print “Welcome to the app!”
+            <br><br><img style="min-width: 240px;" width="45%" src="./images/Image_36.png" alt="">
+            <br><br>Let’s run the code and check the output!
+            <br><br><b>Output:</b>
+            <br><img style="min-width: 240px;" width="45%" src="./images/Image_37.gif" alt="">
+
+
+
+            <br><br>Each module provides many useful functions beyond what we’ve covered.
+            <br><br>To explore more, you can refer to the official Python documentation:
+
+        </p>
+        <ul style="font-size: 1.4rem;">
+            <li>random - <a href="https://docs.python.org/3/library/random.html">https://docs.python.org/3/library/random.html</a></li>
+            <li>time - <a href="https://docs.python.org/3/library/time.html">https://docs.python.org/3/library/time.html</a></li>
+            <li>datetime - <a href="https://docs.python.org/3/library/datetime.html">https://docs.python.org/3/library/datetime.html</a></li>
+            <li>sys - <a href="https://docs.python.org/3/library/sys.html">https://docs.python.org/3/library/sys.html</a></li>
+        </ul>
+        <p>
+            Now, it's your turn to practice the functions we learned today on your end.  
+        </p>
+
+
+    </div>
+
+        <!-- Modals -->
+        
+        
+        
+
+     <script src="https://code.jquery.com/jquery-3.5.1.min.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+        <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+</body>
+
+</html>
